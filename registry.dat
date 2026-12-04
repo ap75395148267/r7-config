@@ -1,4 +1,4 @@
 software:kore, version:12.0, sha:6cad1135ab8734f4e1c7ee0e8250a1687067f7b4298396b0bb9a0f0bf14a41ea
-software:trinacria, version:6.7.6, sha:583ebfaaf69a2e83a6d861665f35b04167c8ce291baf4cff71436dd8dd8777e0
+software:trinacria, version:6.7.12, sha:771fcbe350211358099a198f96a15fee2578d64165b69e03c84514c063174334
 software:naxos, version:0.0.1-test, sha:a89af8525e59aa7173611d11bfa31679e8372a356241f1b2f7033178f6c4aaed
 software:ETNA_SUITE, version:5.1, sha:d5f334b65d8ac09c0a94083b4ad67fb3af918dd60fdb7f9035591bb092838813
